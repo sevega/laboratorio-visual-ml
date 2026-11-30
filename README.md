@@ -4,6 +4,8 @@ Aplicación interactiva en **Python + Streamlit** diseñada para aprender de for
 
 No requiere descargar datasets externos ni archivos CSV: todos los datos de ejemplo se generan internamente con `scikit-learn` (`random_state=42`) para que los resultados sean 100% reproducibles.
 
+> 📘 **¿Quieres la guía completa?** Consulta el **[Manual Completo del Laboratorio (`MANUAL_LABORATORIO_ML.md`)](./MANUAL_LABORATORIO_ML.md)** con el porqué del proyecto, su utilidad, la instalación detallada por ZIP y por GitHub, y solución de problemas frecuentes.
+
 ---
 
 ## 📚 Qué incluye la aplicación
